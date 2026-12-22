@@ -144,6 +144,13 @@ function Index() {
               time they step on the ice. This started with my own desire to improve,
               and it’s built around helping others grow alongside me.
             </p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              I also went to a Kasek hockey camp to take part in community outreach
+              with youth players. Helping others get better is part of what
+              HockeyMaxxing is about—not just improving my own game, but giving
+              back to the hockey community and supporting the next generation
+              of players.
+            </p>
             <p className="mt-6 font-semibold">— Max Hu</p>
           </div>
         </div>
