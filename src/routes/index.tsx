@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Upload, MessageSquare, Trophy } from "lucide-react";
 import heroImage from "@/assets/hockey-hero.jpg";
+import storyImage from "@/assets/max-hu-hockey-story.jpg.asset.json";
 import { AppNav } from "@/components/AppNav";
 import { recentSubmissions } from "@/lib/hockey-data";
 
@@ -106,6 +107,35 @@ function Index() {
             </li>
           ))}
         </ul>
+      </section>
+      <section aria-labelledby="our-story-title" className="mx-auto max-w-6xl px-5 pb-20">
+        <h2 id="our-story-title" className="mb-6 text-3xl font-bold">Our Story</h2>
+        <div className="surface-card grid overflow-hidden rounded-2xl md:grid-cols-2">
+          <img
+            src={storyImage.url}
+            alt="Max Hu at the rink with hockey players"
+            width={1920}
+            height={1280}
+            loading="lazy"
+            className="aspect-[3/2] h-full w-full object-cover"
+          />
+          <div className="flex flex-col justify-center p-7 sm:p-10">
+            <p className="text-sm font-semibold uppercase tracking-widest text-ice">From a player, for players</p>
+            <h3 className="mt-4 text-2xl font-bold">A passion for getting better.</h3>
+            <p className="mt-5 leading-relaxed text-muted-foreground">
+              I’m Max Hu, a prep school hockey player at Loomis Chaffee. I started
+              HockeyMaxxing because I wanted to get better at hockey—and help other
+              players do the same.
+            </p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              The idea is simple: give players a way to look back at their shifts,
+              learn from their game footage, and find things to work on the next
+              time they step on the ice. This started with my own desire to improve,
+              and it’s built around helping others grow alongside me.
+            </p>
+            <p className="mt-6 font-semibold">— Max Hu</p>
+          </div>
+        </div>
       </section>
     </div>
   );
