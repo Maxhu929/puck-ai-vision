@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Upload, MessageSquare, Trophy } from "lucide-react";
 import heroImage from "@/assets/hockey-hero.jpg";
 import storyImage from "@/assets/max-hu-hockey-story.jpg.asset.json";
+import storyActionImage from "@/assets/hockey-story-action.jpg.asset.json";
 import { AppNav } from "@/components/AppNav";
 import { recentSubmissions } from "@/lib/hockey-data";
 
@@ -111,14 +112,24 @@ function Index() {
       <section aria-labelledby="our-story-title" className="mx-auto max-w-6xl px-5 pb-20">
         <h2 id="our-story-title" className="mb-6 text-3xl font-bold">Our Story</h2>
         <div className="surface-card grid overflow-hidden rounded-2xl md:grid-cols-2">
-          <img
-            src={storyImage.url}
-            alt="Max Hu at the rink with hockey players"
-            width={1920}
-            height={1280}
-            loading="lazy"
-            className="aspect-[3/2] h-full w-full object-cover"
-          />
+          <div className="grid gap-1">
+            <img
+              src={storyImage.url}
+              alt="Max Hu at the rink with hockey players"
+              width={1920}
+              height={1280}
+              loading="lazy"
+              className="aspect-[3/2] w-full object-cover"
+            />
+            <img
+              src={storyActionImage.url}
+              alt="Hockey player taking a shot in a Loomis Chaffee jersey"
+              width={1920}
+              height={1280}
+              loading="lazy"
+              className="aspect-[3/2] w-full object-cover"
+            />
+          </div>
           <div className="flex flex-col justify-center p-7 sm:p-10">
             <p className="text-sm font-semibold uppercase tracking-widest text-ice">From a player, for players</p>
             <h3 className="mt-4 text-2xl font-bold">A passion for getting better.</h3>
